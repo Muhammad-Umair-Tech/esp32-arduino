@@ -221,7 +221,7 @@ void setup() {
     preferences.putString("djangoIP", djangoIP);
 
     // Build fetch URL
-    fetchURL = "http://" + djangoIP + ":8000/esp/notices";
+    fetchURL = "https://" + djangoIP + "/esp/notices";
     Serial.println("Fetch URL: " + fetchURL);
     Serial.println("Connected! IP: " + WiFi.localIP().toString());
 
